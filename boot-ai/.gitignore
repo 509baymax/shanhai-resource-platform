@@ -1,0 +1,8 @@
+target/
+uploads/
+*.log
+*.secret
+.env*
+.idea/
+*.iml
+application-local.*

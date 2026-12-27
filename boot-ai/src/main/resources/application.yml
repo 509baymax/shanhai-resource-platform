@@ -1,0 +1,23 @@
+server:
+  address: 127.0.0.1
+  port: ${PORT:8096}
+  servlet:
+    session:
+      cookie:
+        name: SHSESSION
+        http-only: true
+        same-site: strict
+spring:
+  datasource:
+    url: jdbc:mysql://127.0.0.1:${DB_PORT:3396}/shanhai?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true&useSSL=false
+    username: ${DB_USER:shanhai}
+    password: ${DB_PASSWORD}
+  servlet:
+    multipart:
+      max-file-size: 5MB
+      max-request-size: 6MB
+  jackson:
+    time-zone: Asia/Shanghai
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
